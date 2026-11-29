@@ -1,5 +1,7 @@
 # Naina Bandil — Portfolio
 
+https://naina-bandil.netlify.app/
+
 A single-page, responsive Next.js portfolio with:
 - Light/dark theme toggle (saved in localStorage)
 - Sticky navigation with active section indication
